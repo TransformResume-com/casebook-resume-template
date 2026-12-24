@@ -10,6 +10,14 @@
 
 A one-page resume with a small square photo for fresh MBA and PGDM graduates in strategy and consulting. Three plain numbers (CAT percentile, CGPA, work experience) lead the page, followed by education, internships with problem, outcome and impact lines, a case competitions table, skills, positions of responsibility and certifications. Geometric sans type in deep garnet-black with one cobalt tick, single column. The header closes up when the photo is hidden.
 
+## Who this is for
+
+A one-page resume with a small square photo for fresh MBA and PGDM graduates in strategy and consulting.
+
+## Keywords
+
+Casebook resume template, Casebook resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
